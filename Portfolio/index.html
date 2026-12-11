@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore Pawan Patil’s cloud and DevOps portfolio, a Watchtower monitoring case study, and hands-on Linux and networking work.">
+<title>Pawan Patil | Cloud &amp; DevOps</title><link rel="stylesheet" href="styles.css"><script defer src="portfolio.js"></script>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar"><a class="brand" href="#main"><b aria-hidden="true">/ /</b> PAWAN.PATIL</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#skills">Skills</a><a href="#networking">Networking</a><a href="#learning">My Learning</a><a href="#certificates">Certificates</a><a href="#about">About</a><a href="#contact">Contact</a><a class="outline" href="https://github.com/PAVAN2004583">GitHub</a></nav></div></header>
+<main class="wrap" id="main">
+<section class="hero">
+  <div class="intro"><p class="eyebrow"><i></i> CLOUD &amp; DEVOPS PORTFOLIO</p><h1>Pawan<br><em>Patil.</em></h1><p class="lead">I’m an MCA student exploring what keeps cloud applications online, from the Linux host to the first HTTP response.</p><div class="actions"><a class="primary" href="#work">Explore my work</a><button id="print" hidden>Print Resume</button></div></div>
+  <figure><figcaption><span><i></i> NETWORK TOPOLOGY</span><span>ISOMETRIC VIEW</span></figcaption><div class="terrain-view"><canvas id="terrain" width="760" height="460" role="img" aria-label="Illustrated network of three relay stations on a wireframe landscape"></canvas><svg class="relay-overlay" viewBox="0 0 760 460" aria-hidden="true" focusable="false"></svg></div><div class="legend"><span><b></b> Relay station</span><span><b></b> Network link</span></div></figure>
+</section>
+<section id="work"><p class="eyebrow">SELECTED WORK</p><div class="project"><div class="console"><div class="console-head"><span class="lights">● ● ●</span> watchtower.monitor</div><div class="instrument"><p class="eyebrow">HTTP RESPONSE DEMO</p><div class="reading"><strong id="code">200</strong><span id="state">Healthy</span></div><div class="chart"><svg viewBox="0 0 400 85" preserveAspectRatio="none" aria-hidden="true"><path id="trace" d="M0 59 L45 59 55 48 67 60 103 60 112 54 124 57 160 57 175 32 186 63 198 53 257 53 270 42 281 54 330 54 342 47 356 56 400 56"/></svg></div><fieldset id="scenarios" hidden><legend>Simulate a check</legend><button type="button" data-scenario="healthy" aria-pressed="true">Healthy</button><button type="button" data-scenario="slow" aria-pressed="false">Slow</button><button type="button" data-scenario="down" aria-pressed="false">Down</button></fieldset><p id="outcome" role="status">The endpoint returned its expected status in 186 ms.</p></div></div>
+<div class="project-copy"><p class="eyebrow">WEBSITE MONITORING</p><h2>Watchtower</h2><p>A monitoring dashboard that checks websites on a schedule and keeps a history of response times and incidents.</p><div class="tags"><span>React</span><span>Node.js</span><span>HTTP/S</span></div><a class="link" href="https://github.com/PAVAN2004583/watchtower-app">Explore source code</a><details><summary>Read the case study</summary><h3>The problem</h3><p>Opening a website tells me whether it works now. To investigate downtime, I need to know when failures started and how long they lasted.</p><h3>How I built it</h3><p>A Node.js service runs scheduled checks and stores results in JSON. A React dashboard shows the history. Keeping the checker separate lets it continue running after the dashboard closes.</p><h3>Deployment lesson</h3><p>GitHub Pages can serve the dashboard. The monitoring service needs a running backend to make requests and save results between checks.</p></details></div></div></section>
+<section id="skills"><p class="eyebrow">TECHNICAL SKILLS</p><h2>Cloud &amp; DevOps toolkit</h2><div class="cards toolkit"><article><div class="tool-head"><span class="logo-tile"><img src="logos/aws.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Cloud computing</small><h3>AWS</h3></div></div><p>I’m learning how EC2 compute, S3 storage, and IAM permissions fit together in an AWS environment.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/docker-original.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Containers</small><h3>Docker</h3></div></div><p>I run Ubuntu in containers, mount local folders, and use Docker commands to start, stop, and inspect my environment.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/githubactions-original.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>CI/CD</small><h3>GitHub Actions</h3></div></div><p>I’m practising workflows that run a build when code is pushed to a repository.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/git-original.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Version control</small><h3>Git</h3></div></div><p>I use branches to work on changes separately, then merge and push updates to GitHub.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/linux-original.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>System administration</small><h3>Linux</h3></div></div><p>I practise shell commands, user and group management, and file permissions.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/ubuntu-original.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Development environment</small><h3>Ubuntu</h3></div></div><p>I use Ubuntu in VirtualBox and Docker to practise package management and troubleshoot command-line tools.</p></article>
+</div><p class="network-note"><strong>Networking fundamentals</strong> I trace requests from DNS lookup to HTTP response and use status codes to investigate failures.</p><div class="learning-goals"><h3>Next learning goals</h3><p>Cloud and DevOps labs I plan to practise.</p><div class="cards toolkit">
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/terraform.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Infrastructure as code</small><h3>Terraform</h3></div></div><p>Define an AWS VPC and subnet in configuration, then review the planned changes before applying them.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/kubernetes.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Container orchestration</small><h3>Kubernetes</h3></div></div><p>Deploy a container, expose it through a Service, and inspect pod events when it fails to start.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/bash.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Linux automation</small><h3>Bash</h3></div></div><p>Write a shell script that checks disk usage and returns a failure code when space runs low.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/python.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Operations scripting</small><h3>Python</h3></div></div><p>Parse an HTTP log and report which endpoints returned the most errors.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/prometheus.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Metrics collection</small><h3>Prometheus</h3></div></div><p>Collect request counts and latency metrics from a sample service.</p></article>
+<article><div class="tool-head"><span class="logo-tile"><img src="logos/grafana.svg" alt="" width="44" height="44" loading="lazy"></span><div><small>Monitoring dashboards</small><h3>Grafana</h3></div></div><p>Chart request latency and error rates from Prometheus to investigate a slow service.</p></article>
+</div></div></section>
+<section id="networking" aria-labelledby="network-title">
+  <p class="eyebrow">NETWORKING LAB</p><h2 id="network-title">Follow an HTTPS request</h2>
+  <p class="section-intro">Select a stage to trace an example HTTPS request over TCP, from a domain name to a response a monitor can record.</p>
+  <div class="request-path">
+    <details name="request-stage" open><summary><small>01</small> DNS lookup</summary><div><h3>Find the destination</h3><p>DNS lets the client look up an IP address for the hostname. A cached answer can save a fresh lookup. If the name cannot be resolved, this request stops here.</p><code>example.org → IP address</code></div></details>
+    <details name="request-stage"><summary><small>02</small> IP routing</summary><div><h3>Choose the next hop</h3><p>The host uses its routing table to decide where to send packets. In a cloud network, subnet routes determine which gateway or other destination can carry the traffic onward.</p><code>Source subnet → next hop</code></div></details>
+    <details name="request-stage"><summary><small>03</small> TCP connection</summary><div><h3>Reach the listening port</h3><p>The client opens a TCP connection to port 443. A timeout can point to a routing or firewall issue. A refusal often means the destination is reachable but no service is accepting that connection.</p><code>SYN → SYN-ACK → ACK</code></div></details>
+    <details name="request-stage"><summary><small>04</small> TLS handshake</summary><div><h3>Establish an encrypted session</h3><p>The client checks the server certificate and negotiates encryption. A certificate that is expired or issued for a different hostname can stop the request before any HTTP response arrives.</p><code>Server identity → encrypted connection</code></div></details>
+    <details name="request-stage"><summary><small>05</small> HTTP response</summary><div><h3>Read the application’s answer</h3><p>The client sends its request. An HTTP 503 means a server or proxy responded but could not serve it. Watchtower can record that status alongside the elapsed time.</p><code>GET / → 200 OK or 503 Service Unavailable</code></div></details>
+  </div>
+</section>
+<section id="learning" aria-labelledby="learning-title">
+  <p class="eyebrow">FIELD NOTES</p><h2 id="learning-title">My Learning</h2>
+  <p class="section-intro">Notes from my cloud and DevOps practice. These are the exercises and troubleshooting moments that helped the concepts click for me.</p>
+  <div class="journal">
+    <!-- To publish a learning note, copy a details block and edit its topic, title and paragraphs. -->
+    <details open><summary><small>LINUX</small>Learning permissions in Ubuntu</summary><div><p>I installed Ubuntu in VirtualBox and used the terminal to practise working with files, users, and groups. Reading permissions with <code>ls -l</code> helped me connect each group of letters to the owner, group, or everyone else.</p><p><strong>What I took away</strong> When access fails, my first question is which user is running the command and what that user can read or write.</p></div></details>
+    <details><summary><small>DOCKER</small>Getting a Windows bind mount working</summary><div><p>I tried mounting a Downloads folder into my Ubuntu container and hit an access error. Checking <code>$env:USERPROFILE</code> in PowerShell showed that the path I had copied belonged to a different Windows user.</p><p><strong>What I took away</strong> A bind mount has two paths. I check the source on Windows first, then look for the mounted files at the destination inside the container.</p></div></details>
+    <details><summary><small>WEB DEPLOYMENT</small>Tracing a 405 in Watchtower</summary><div><p>My dashboard loaded on GitHub Pages, but login returned HTTP 405. Following the request helped me see that publishing the React files had only deployed the frontend. The Node.js API still needed a running host.</p><p><strong>What I took away</strong> A working homepage tests only one part of an application. I also check where the browser sends its API requests.</p></div></details>
+  </div>
+</section>
+<section id="certificates" aria-labelledby="certificates-title">
+  <h2 id="certificates-title">Certificates</h2>
+  <div class="certificate-list">
+    <!-- Replace the empty state with a certificate title, issuer and verification link when available. -->
+    <p class="certificate-empty">No certificates published yet.</p>
+  </div>
+</section>
+<section id="about"><p class="eyebrow">ABOUT ME</p><h2>Learning by running things.</h2><div class="about"><p>I’m studying for my MCA at K. K. Wagh in Nashik after completing my BCA at Pratap College, Amalner. My goal is to work in cloud support and DevOps. I enjoy following a problem from its first error message to the configuration behind it.</p><div><small>CAREER FOCUS</small><strong>Cloud engineering &amp; DevOps</strong><small>BASED IN</small><strong>Nashik, India</strong></div></div></section>
+<section id="contact" aria-labelledby="contact-title">
+  <p class="eyebrow">CONTACT</p>
+  <h2 id="contact-title">Get in touch</h2>
+  <p class="lead">I’d love to hear about cloud  internships, DevOps projects, and opportunities to learn.</p>
+  <div class="contact-links">
+    <a href="https://www.linkedin.com/in/pavan-patil-b3ba78449/"><strong>LinkedIn</strong><span>Connect with me</span></a>
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pavanbhagwanpatil%40gmail.com" target="_blank" rel="noopener noreferrer"><strong>Gmail</strong><span>pavanbhagwanpatil@gmail.com</span></a>
+    <a href="https://github.com/PAVAN2004583"><strong>GitHub</strong><span>@PAVAN2004583</span></a>
+  </div>
+</section></main>
+<footer><div class="wrap bar"><span>Pawan Patil · Cloud portfolio</span><a href="#main">Back to top</a></div></footer></body></html>
